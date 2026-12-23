@@ -39,6 +39,81 @@
       "medium": "wiki",
       "url": "https://tardis.wiki/",
       "status": "discovery_pending"
+    },
+    {
+      "medium": "audio",
+      "url": "https://en.wikipedia.org/wiki/List_of_Doctor_Who_audio_plays_by_Big_Finish",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "books",
+      "url": "https://en.wikipedia.org/wiki/List_of_Doctor_Who_novels",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "books",
+      "url": "https://en.wikipedia.org/wiki/Virgin_New_Adventures",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "books",
+      "url": "https://en.wikipedia.org/wiki/Virgin_Missing_Adventures",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "books",
+      "url": "https://en.wikipedia.org/wiki/Eighth_Doctor_Adventures",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "books",
+      "url": "https://en.wikipedia.org/wiki/Past_Doctor_Adventures",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "books",
+      "url": "https://en.wikipedia.org/wiki/New_Series_Adventures",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "books",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Who_Short_Trips",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "comics",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Who_comics",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "comics",
+      "url": "https://en.wikipedia.org/wiki/List_of_Doctor_Who_comic_stories",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "games",
+      "url": "https://en.wikipedia.org/wiki/List_of_Doctor_Who_video_games",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "audio",
+      "url": "https://en.wikipedia.org/wiki/Gallifrey_(audio_series)",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "audio",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Who_Unbound",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "audio",
+      "url": "https://en.wikipedia.org/wiki/Bernice_Summerfield_(audio_series)",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "audio",
+      "url": "https://en.wikipedia.org/wiki/The_War_Doctor_(audio_drama_series)",
+      "status": "discovery_pending"
     }
   ]
 }
