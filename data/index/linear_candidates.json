@@ -1,0 +1,4202 @@
+[
+  {
+    "story": "The Romans (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384243239",
+    "revision": 1384243239,
+    "expression": "64 AD",
+    "year_min": 64,
+    "year_max": 64,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Eaters of Light",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384427122",
+    "revision": 1384427122,
+    "expression": "2nd century",
+    "year_min": 101,
+    "year_max": 200,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Pandorica Opens",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428774",
+    "revision": 1364428774,
+    "expression": "102 AD",
+    "year_min": 102,
+    "year_max": 102,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Resolution (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1353641357",
+    "revision": 1353641357,
+    "expression": "9th century",
+    "year_min": 801,
+    "year_max": 900,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Time Meddler",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1389379068",
+    "revision": 1389379068,
+    "expression": "1066",
+    "year_min": 1066,
+    "year_max": 1066,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Time Meddler",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1389379068",
+    "revision": 1389379068,
+    "expression": "1066",
+    "year_min": 1066,
+    "year_max": 1066,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Crusade (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391949055",
+    "revision": 1391949055,
+    "expression": "12th century",
+    "year_min": 1101,
+    "year_max": 1200,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Magician's Apprentice (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313868",
+    "revision": 1387313868,
+    "expression": "1138",
+    "year_min": 1138,
+    "year_max": 1138,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Robot of Sherwood",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384402302",
+    "revision": 1384402302,
+    "expression": "1190",
+    "year_min": 1190,
+    "year_max": 1190,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Rebel Flesh",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1359879575",
+    "revision": 1359879575,
+    "expression": "13th century",
+    "year_min": 1201,
+    "year_max": 1300,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Bells of Saint John",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388506724",
+    "revision": 1388506724,
+    "expression": "1207",
+    "year_min": 1207,
+    "year_max": 1207,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The King's Demons",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384244950",
+    "revision": 1384244950,
+    "expression": "1215",
+    "year_min": 1215,
+    "year_max": 1215,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Marco Polo (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384230355",
+    "revision": 1384230355,
+    "expression": "1289",
+    "year_min": 1289,
+    "year_max": 1289,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Can You Hear Me? (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364426782",
+    "revision": 1364426782,
+    "expression": "1380",
+    "year_min": 1380,
+    "year_max": 1380,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Aztecs (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231770",
+    "revision": 1384231770,
+    "expression": "15th century",
+    "year_min": 1401,
+    "year_max": 1500,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Masque of Mandragora",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1392279110",
+    "revision": 1392279110,
+    "expression": "15th century",
+    "year_min": 1401,
+    "year_max": 1500,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Day of the Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388135028",
+    "revision": 1388135028,
+    "expression": "1562",
+    "year_min": 1562,
+    "year_max": 1562,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Day of the Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388135028",
+    "revision": 1388135028,
+    "expression": "1562",
+    "year_min": 1562,
+    "year_max": 1562,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Massacre (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388796783",
+    "revision": 1388796783,
+    "expression": "1572",
+    "year_min": 1572,
+    "year_max": 1572,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Vampires of Venice",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387314427",
+    "revision": 1387314427,
+    "expression": "1580",
+    "year_min": 1580,
+    "year_max": 1580,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1598",
+    "year_min": 1598,
+    "year_max": 1598,
+    "status": "unverified_candidate",
+    "ordinal": 11
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1599",
+    "year_min": 1599,
+    "year_max": 1599,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1599",
+    "year_min": 1599,
+    "year_max": 1599,
+    "status": "unverified_candidate",
+    "ordinal": 12
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1599",
+    "year_min": 1599,
+    "year_max": 1599,
+    "status": "unverified_candidate",
+    "ordinal": 13
+  },
+  {
+    "story": "The Awakening (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384245631",
+    "revision": 1384245631,
+    "expression": "17th century",
+    "year_min": 1601,
+    "year_max": 1700,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Curse of the Black Spot",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313109",
+    "revision": 1387313109,
+    "expression": "17th century",
+    "year_min": 1601,
+    "year_max": 1700,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Witchfinders",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384447855",
+    "revision": 1384447855,
+    "expression": "1612",
+    "year_min": 1612,
+    "year_max": 1612,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Silver Nemesis",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238361",
+    "revision": 1384238361,
+    "expression": "1638",
+    "year_min": 1638,
+    "year_max": 1638,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Silver Nemesis",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238361",
+    "revision": 1384238361,
+    "expression": "1638",
+    "year_min": 1638,
+    "year_max": 1638,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Silver Nemesis",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238361",
+    "revision": 1384238361,
+    "expression": "1638",
+    "year_min": 1638,
+    "year_max": 1638,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Silver Nemesis",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238361",
+    "revision": 1384238361,
+    "expression": "1638",
+    "year_min": 1638,
+    "year_max": 1638,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "The Woman Who Lived",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384410251",
+    "revision": 1384410251,
+    "expression": "1651",
+    "year_min": 1651,
+    "year_max": 1651,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Black Orchid (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384243542",
+    "revision": 1384243542,
+    "expression": "1666",
+    "year_min": 1666,
+    "year_max": 1666,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Wild Blue Yonder (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391458997",
+    "revision": 1391458997,
+    "expression": "1666",
+    "year_min": 1666,
+    "year_max": 1666,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Curse of the Black Spot",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313109",
+    "revision": 1387313109,
+    "expression": "1699",
+    "year_min": 1699,
+    "year_max": 1699,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Girl in the Fireplace",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368727887",
+    "revision": 1368727887,
+    "expression": "18th century",
+    "year_min": 1701,
+    "year_max": 1800,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Legend of the Sea Devils",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388502351",
+    "revision": 1388502351,
+    "expression": "1807",
+    "year_min": 1807,
+    "year_max": 1807,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Legend of the Sea Devils",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388502351",
+    "revision": 1388502351,
+    "expression": "1807",
+    "year_min": 1807,
+    "year_max": 1807,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Rogue (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384495864",
+    "revision": 1384495864,
+    "expression": "1813",
+    "year_min": 1813,
+    "year_max": 1813,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Thin Ice (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390400448",
+    "revision": 1390400448,
+    "expression": "1814",
+    "year_min": 1814,
+    "year_max": 1814,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Thin Ice (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390400448",
+    "revision": 1390400448,
+    "expression": "1814",
+    "year_min": 1814,
+    "year_max": 1814,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Thin Ice (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390400448",
+    "revision": 1390400448,
+    "expression": "1814",
+    "year_min": 1814,
+    "year_max": 1814,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Thin Ice (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390400448",
+    "revision": 1390400448,
+    "expression": "1814",
+    "year_min": 1814,
+    "year_max": 1814,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "Thin Ice (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390400448",
+    "revision": 1390400448,
+    "expression": "1831",
+    "year_min": 1831,
+    "year_max": 1831,
+    "status": "unverified_candidate",
+    "ordinal": 7
+  },
+  {
+    "story": "Spyfall (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364309528",
+    "revision": 1364309528,
+    "expression": "1834",
+    "year_min": 1834,
+    "year_max": 1834,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Thin Ice (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390400448",
+    "revision": 1390400448,
+    "expression": "1845",
+    "year_min": 1845,
+    "year_max": 1845,
+    "status": "unverified_candidate",
+    "ordinal": 8
+  },
+  {
+    "story": "The Next Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1369497130",
+    "revision": 1369497130,
+    "expression": "1851",
+    "year_min": 1851,
+    "year_max": 1851,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Wish World",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385578169",
+    "revision": 1385578169,
+    "expression": "1865",
+    "year_min": 1865,
+    "year_max": 1865,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Evil of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391225527",
+    "revision": 1391225527,
+    "expression": "1866",
+    "year_min": 1866,
+    "year_max": 1866,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Unquiet Dead",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391589067",
+    "revision": 1391589067,
+    "expression": "1869",
+    "year_min": 1869,
+    "year_max": 1869,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Tooth and Claw (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1369065105",
+    "revision": 1369065105,
+    "expression": "1879",
+    "year_min": 1879,
+    "year_max": 1879,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Ghost Light (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238352",
+    "revision": 1384238352,
+    "expression": "1881",
+    "year_min": 1881,
+    "year_max": 1881,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Empress of Mars",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387454157",
+    "revision": 1387454157,
+    "expression": "1881",
+    "year_min": 1881,
+    "year_max": 1881,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Ghost Light (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238352",
+    "revision": 1384238352,
+    "expression": "1883",
+    "year_min": 1883,
+    "year_max": 1883,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Attack of the Graske",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1383208955",
+    "revision": 1383208955,
+    "expression": "1883",
+    "year_min": 1883,
+    "year_max": 1883,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Timelash",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386986548",
+    "revision": 1386986548,
+    "expression": "1885",
+    "year_min": 1885,
+    "year_max": 1885,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Unicorn and the Wasp",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1380910431",
+    "revision": 1380910431,
+    "expression": "1886",
+    "year_min": 1886,
+    "year_max": 1886,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Unicorn and the Wasp",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1380910431",
+    "revision": 1380910431,
+    "expression": "1886",
+    "year_min": 1886,
+    "year_max": 1886,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Vincent and the Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+    "revision": 1378402369,
+    "expression": "1890",
+    "year_min": 1890,
+    "year_max": 1890,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Vincent and the Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1378402369",
+    "revision": 1378402369,
+    "expression": "1890",
+    "year_min": 1890,
+    "year_max": 1890,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Snowmen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387238627",
+    "revision": 1387238627,
+    "expression": "1892",
+    "year_min": 1892,
+    "year_max": 1892,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "The Crimson Horror",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388518652",
+    "revision": 1388518652,
+    "expression": "1892",
+    "year_min": 1892,
+    "year_max": 1892,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "The Crimson Horror",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388518652",
+    "revision": 1388518652,
+    "expression": "1893",
+    "year_min": 1893,
+    "year_max": 1893,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Name of the Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388518228",
+    "revision": 1388518228,
+    "expression": "1893",
+    "year_min": 1893,
+    "year_max": 1893,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The War Games",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387503630",
+    "revision": 1387503630,
+    "expression": "20th century",
+    "year_min": 1901,
+    "year_max": 2000,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Day of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231910",
+    "revision": 1384231910,
+    "expression": "20th century",
+    "year_min": 1901,
+    "year_max": 2000,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Horror of Fang Rock",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1389277846",
+    "revision": 1389277846,
+    "expression": "20th century",
+    "year_min": 1901,
+    "year_max": 2000,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Time Warrior",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1389245180",
+    "revision": 1389245180,
+    "expression": "20th century",
+    "year_min": 1901,
+    "year_max": 2000,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Time Warrior",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1389245180",
+    "revision": 1389245180,
+    "expression": "20th century",
+    "year_min": 1901,
+    "year_max": 2000,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Masque of Mandragora",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1392279110",
+    "revision": 1392279110,
+    "expression": "20th century",
+    "year_min": 1901,
+    "year_max": 2000,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Bells of Saint John",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388506724",
+    "revision": 1388506724,
+    "expression": "20th century",
+    "year_min": 1901,
+    "year_max": 2000,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Spyfall (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364309528",
+    "revision": 1364309528,
+    "expression": "20th century",
+    "year_min": 1901,
+    "year_max": 2000,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Ascension of the Cybermen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1378743279",
+    "revision": 1378743279,
+    "expression": "20th century",
+    "year_min": 1901,
+    "year_max": 2000,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Village of the Angels",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364300718",
+    "revision": 1364300718,
+    "expression": "1901",
+    "year_min": 1901,
+    "year_max": 1901,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Village of the Angels",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364300718",
+    "revision": 1364300718,
+    "expression": "1901",
+    "year_min": 1901,
+    "year_max": 1901,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Village of the Angels",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364300718",
+    "revision": 1364300718,
+    "expression": "1901",
+    "year_min": 1901,
+    "year_max": 1901,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "Nikola Tesla's Night of Terror",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364456427",
+    "revision": 1364456427,
+    "expression": "1903",
+    "year_min": 1903,
+    "year_max": 1903,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Survivors of the Flux",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364305710",
+    "revision": 1364305710,
+    "expression": "1904",
+    "year_min": 1904,
+    "year_max": 1904,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Pyramids of Mars",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390555622",
+    "revision": 1390555622,
+    "expression": "1911",
+    "year_min": 1911,
+    "year_max": 1911,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Family of Blood",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386185095",
+    "revision": 1386185095,
+    "expression": "1913",
+    "year_min": 1913,
+    "year_max": 1913,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Family of Blood",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386185095",
+    "revision": 1386185095,
+    "expression": "1913",
+    "year_min": 1913,
+    "year_max": 1913,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Human Nature (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386175235",
+    "revision": 1386175235,
+    "expression": "1913",
+    "year_min": 1913,
+    "year_max": 1913,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Twice Upon a Time (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384434539",
+    "revision": 1384434539,
+    "expression": "1914",
+    "year_min": 1914,
+    "year_max": 1914,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Power of the Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1380618957",
+    "revision": 1380618957,
+    "expression": "1916",
+    "year_min": 1916,
+    "year_max": 1916,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Power of the Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1380618957",
+    "revision": 1380618957,
+    "expression": "1916",
+    "year_min": 1916,
+    "year_max": 1916,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Woman Who Lived",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384410251",
+    "revision": 1384410251,
+    "expression": "1919",
+    "year_min": 1919,
+    "year_max": 1919,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Blink (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390795439",
+    "revision": 1390795439,
+    "expression": "1920",
+    "year_min": 1920,
+    "year_max": 1920,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Black Orchid (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384243542",
+    "revision": 1384243542,
+    "expression": "1925",
+    "year_min": 1925,
+    "year_max": 1925,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Giggle",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384492593",
+    "revision": 1384492593,
+    "expression": "1925",
+    "year_min": 1925,
+    "year_max": 1925,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Giggle",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384492593",
+    "revision": 1384492593,
+    "expression": "1925",
+    "year_min": 1925,
+    "year_max": 1925,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Devil's Chord",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1374021452",
+    "revision": 1374021452,
+    "expression": "1925",
+    "year_min": 1925,
+    "year_max": 1925,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Carnival of Monsters",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1389865753",
+    "revision": 1389865753,
+    "expression": "1926",
+    "year_min": 1926,
+    "year_max": 1926,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Unicorn and the Wasp",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1380910431",
+    "revision": 1380910431,
+    "expression": "1926",
+    "year_min": 1926,
+    "year_max": 1926,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Daleks in Manhattan",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388888473",
+    "revision": 1388888473,
+    "expression": "1930",
+    "year_min": 1930,
+    "year_max": 1930,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Evolution of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364303320",
+    "revision": 1364303320,
+    "expression": "1930",
+    "year_min": 1930,
+    "year_max": 1930,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Empress of Mars",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387454157",
+    "revision": 1387454157,
+    "expression": "1930",
+    "year_min": 1930,
+    "year_max": 1930,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Let's Kill Hitler",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1380683315",
+    "revision": 1380683315,
+    "expression": "1938",
+    "year_min": 1938,
+    "year_max": 1938,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Angels Take Manhattan",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388134814",
+    "revision": 1388134814,
+    "expression": "1938",
+    "year_min": 1938,
+    "year_max": 1938,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Angels Take Manhattan",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388134814",
+    "revision": 1388134814,
+    "expression": "1938",
+    "year_min": 1938,
+    "year_max": 1938,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Empty Child",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386185090",
+    "revision": 1386185090,
+    "expression": "1941",
+    "year_min": 1941,
+    "year_max": 1941,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Pandorica Opens",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428774",
+    "revision": 1364428774,
+    "expression": "1941",
+    "year_min": 1941,
+    "year_max": 1941,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Doctor, the Widow and the Wardrobe",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428730",
+    "revision": 1364428730,
+    "expression": "1941",
+    "year_min": 1941,
+    "year_max": 1941,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "P.S. (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1354007792",
+    "revision": 1354007792,
+    "expression": "1946",
+    "year_min": 1946,
+    "year_max": 1946,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Dreamland (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1374479476",
+    "revision": 1374479476,
+    "expression": "1947",
+    "year_min": 1947,
+    "year_max": 1947,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Dreamland (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1374479476",
+    "revision": 1374479476,
+    "expression": "1947",
+    "year_min": 1947,
+    "year_max": 1947,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Demons of the Punjab",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1392857991",
+    "revision": 1392857991,
+    "expression": "1947",
+    "year_min": 1947,
+    "year_max": 1947,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1952",
+    "year_min": 1952,
+    "year_max": 1952,
+    "status": "unverified_candidate",
+    "ordinal": 14
+  },
+  {
+    "story": "Lux (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388071524",
+    "revision": 1388071524,
+    "expression": "1952",
+    "year_min": 1952,
+    "year_max": 1952,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Lux (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388071524",
+    "revision": 1388071524,
+    "expression": "1952",
+    "year_min": 1952,
+    "year_max": 1952,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Idiot's Lantern",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1365802756",
+    "revision": 1365802756,
+    "expression": "1953",
+    "year_min": 1953,
+    "year_max": 1953,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Lazarus Experiment",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1311515413",
+    "revision": 1311515413,
+    "expression": "1953",
+    "year_min": 1953,
+    "year_max": 1953,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Sleep No More (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382898257",
+    "revision": 1382898257,
+    "expression": "1954",
+    "year_min": 1954,
+    "year_max": 1954,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Rosa (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364305433",
+    "revision": 1364305433,
+    "expression": "1955",
+    "year_min": 1955,
+    "year_max": 1955,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Survivors of the Flux",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364305710",
+    "revision": 1364305710,
+    "expression": "1958",
+    "year_min": 1958,
+    "year_max": 1958,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Delta and the Bannermen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384226081",
+    "revision": 1384226081,
+    "expression": "1959",
+    "year_min": 1959,
+    "year_max": 1959,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Remembrance of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385052211",
+    "revision": 1385052211,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Remembrance of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385052211",
+    "revision": 1385052211,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Edge of Destruction",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384230234",
+    "revision": 1384230234,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Snowmen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387238627",
+    "revision": 1387238627,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 8
+  },
+  {
+    "story": "Listen (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388541089",
+    "revision": 1388541089,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Into the Dalek",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384480460",
+    "revision": 1384480460,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Magician's Apprentice (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313868",
+    "revision": 1387313868,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "The Witch's Familiar",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382907521",
+    "revision": 1382907521,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Hell Bent (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382870143",
+    "revision": 1382870143,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Oxygen (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385616493",
+    "revision": 1385616493,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Devil's Chord",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1374021452",
+    "revision": 1374021452,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Devil's Chord",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1374021452",
+    "revision": 1374021452,
+    "expression": "1963",
+    "year_min": 1963,
+    "year_max": 1963,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Planet of the Ood",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384292608",
+    "revision": 1384292608,
+    "expression": "1964",
+    "year_min": 1964,
+    "year_max": 1964,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Wedding of River Song",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428815",
+    "revision": 1364428815,
+    "expression": "1964",
+    "year_min": 1964,
+    "year_max": 1964,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Time Heist",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1355112537",
+    "revision": 1355112537,
+    "expression": "1964",
+    "year_min": 1964,
+    "year_max": 1964,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Flatline (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390361881",
+    "revision": 1390361881,
+    "expression": "1964",
+    "year_min": 1964,
+    "year_max": 1964,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Chase (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384243295",
+    "revision": 1384243295,
+    "expression": "1965",
+    "year_min": 1965,
+    "year_max": 1965,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Boom Town (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391590196",
+    "revision": 1391590196,
+    "expression": "1965",
+    "year_min": 1965,
+    "year_max": 1965,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1965",
+    "year_min": 1965,
+    "year_max": 1965,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1965",
+    "year_min": 1965,
+    "year_max": 1965,
+    "status": "unverified_candidate",
+    "ordinal": 10
+  },
+  {
+    "story": "The Fires of Pompeii",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388446385",
+    "revision": 1388446385,
+    "expression": "1965",
+    "year_min": 1965,
+    "year_max": 1965,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Day of the Moon",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1379315080",
+    "revision": 1379315080,
+    "expression": "1965",
+    "year_min": 1965,
+    "year_max": 1965,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "1965",
+    "year_min": 1965,
+    "year_max": 1965,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "1965",
+    "year_min": 1965,
+    "year_max": 1965,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "The Eaters of Light",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384427122",
+    "revision": 1384427122,
+    "expression": "1965",
+    "year_min": 1965,
+    "year_max": 1965,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Evil of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391225527",
+    "revision": 1391225527,
+    "expression": "1966",
+    "year_min": 1966,
+    "year_max": 1966,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Chase (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384243295",
+    "revision": 1384243295,
+    "expression": "1966",
+    "year_min": 1966,
+    "year_max": 1966,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Massacre (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388796783",
+    "revision": 1388796783,
+    "expression": "1966",
+    "year_min": 1966,
+    "year_max": 1966,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Faceless Ones",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391482493",
+    "revision": 1391482493,
+    "expression": "1966",
+    "year_min": 1966,
+    "year_max": 1966,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Victory of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384344392",
+    "revision": 1384344392,
+    "expression": "1966",
+    "year_min": 1966,
+    "year_max": 1966,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Curse of the Black Spot",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313109",
+    "revision": 1387313109,
+    "expression": "1966",
+    "year_min": 1966,
+    "year_max": 1966,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "1966",
+    "year_min": 1966,
+    "year_max": 1966,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "The Girl Who Died",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387237873",
+    "revision": 1387237873,
+    "expression": "1966",
+    "year_min": 1966,
+    "year_max": 1966,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Oxygen (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385616493",
+    "revision": 1385616493,
+    "expression": "1966",
+    "year_min": 1966,
+    "year_max": 1966,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Army of Ghosts",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1366046102",
+    "revision": 1366046102,
+    "expression": "1967",
+    "year_min": 1967,
+    "year_max": 1967,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Victory of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384344392",
+    "revision": 1384344392,
+    "expression": "1967",
+    "year_min": 1967,
+    "year_max": 1967,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Closing Time (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387228163",
+    "revision": 1387228163,
+    "expression": "1967",
+    "year_min": 1967,
+    "year_max": 1967,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Snowmen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387238627",
+    "revision": 1387238627,
+    "expression": "1967",
+    "year_min": 1967,
+    "year_max": 1967,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "The Snowmen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387238627",
+    "revision": 1387238627,
+    "expression": "1967",
+    "year_min": 1967,
+    "year_max": 1967,
+    "status": "unverified_candidate",
+    "ordinal": 7
+  },
+  {
+    "story": "Village of the Angels",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364300718",
+    "revision": 1364300718,
+    "expression": "1967",
+    "year_min": 1967,
+    "year_max": 1967,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Village of the Angels",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364300718",
+    "revision": 1364300718,
+    "expression": "1967",
+    "year_min": 1967,
+    "year_max": 1967,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Village of the Angels",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364300718",
+    "revision": 1364300718,
+    "expression": "1967",
+    "year_min": 1967,
+    "year_max": 1967,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "Army of Ghosts",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1366046102",
+    "revision": 1366046102,
+    "expression": "1968",
+    "year_min": 1968,
+    "year_max": 1968,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Smith and Jones (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1362930330",
+    "revision": 1362930330,
+    "expression": "1968",
+    "year_min": 1968,
+    "year_max": 1968,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Impossible Astronaut",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390525384",
+    "revision": 1390525384,
+    "expression": "1968",
+    "year_min": 1968,
+    "year_max": 1968,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "The Almost People",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428688",
+    "revision": 1364428688,
+    "expression": "1968",
+    "year_min": 1968,
+    "year_max": 1968,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Closing Time (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387228163",
+    "revision": 1387228163,
+    "expression": "1968",
+    "year_min": 1968,
+    "year_max": 1968,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Snowmen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387238627",
+    "revision": 1387238627,
+    "expression": "1968",
+    "year_min": 1968,
+    "year_max": 1968,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "The Caretaker (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1376747647",
+    "revision": 1376747647,
+    "expression": "1968",
+    "year_min": 1968,
+    "year_max": 1968,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Death in Heaven",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386259951",
+    "revision": 1386259951,
+    "expression": "1968",
+    "year_min": 1968,
+    "year_max": 1968,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Witch's Familiar",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382907521",
+    "revision": 1382907521,
+    "expression": "1968",
+    "year_min": 1968,
+    "year_max": 1968,
+    "status": "unverified_candidate",
+    "ordinal": 9
+  },
+  {
+    "story": "Blink (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390795439",
+    "revision": 1390795439,
+    "expression": "1969",
+    "year_min": 1969,
+    "year_max": 1969,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Blink (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390795439",
+    "revision": 1390795439,
+    "expression": "1969",
+    "year_min": 1969,
+    "year_max": 1969,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "Blink (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390795439",
+    "revision": 1390795439,
+    "expression": "1969",
+    "year_min": 1969,
+    "year_max": 1969,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "The Sound of Drums",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1376439914",
+    "revision": 1376439914,
+    "expression": "1969",
+    "year_min": 1969,
+    "year_max": 1969,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Impossible Astronaut",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390525384",
+    "revision": 1390525384,
+    "expression": "1969",
+    "year_min": 1969,
+    "year_max": 1969,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Impossible Astronaut",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390525384",
+    "revision": 1390525384,
+    "expression": "1969",
+    "year_min": 1969,
+    "year_max": 1969,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Impossible Astronaut",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390525384",
+    "revision": 1390525384,
+    "expression": "1969",
+    "year_min": 1969,
+    "year_max": 1969,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Doctor's Wife",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313219",
+    "revision": 1387313219,
+    "expression": "1969",
+    "year_min": 1969,
+    "year_max": 1969,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Heaven Sent (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382870074",
+    "revision": 1382870074,
+    "expression": "1969",
+    "year_min": 1969,
+    "year_max": 1969,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Oxygen (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385616493",
+    "revision": 1385616493,
+    "expression": "1969",
+    "year_min": 1969,
+    "year_max": 1969,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Rose (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388090230",
+    "revision": 1388090230,
+    "expression": "1970",
+    "year_min": 1970,
+    "year_max": 1970,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Doctor's Wife",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313219",
+    "revision": 1387313219,
+    "expression": "1970",
+    "year_min": 1970,
+    "year_max": 1970,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Sleep No More (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382898257",
+    "revision": 1382898257,
+    "expression": "1970",
+    "year_min": 1970,
+    "year_max": 1970,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Rose (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388090230",
+    "revision": 1388090230,
+    "expression": "1971",
+    "year_min": 1971,
+    "year_max": 1971,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Father's Day (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1353991056",
+    "revision": 1353991056,
+    "expression": "1971",
+    "year_min": 1971,
+    "year_max": 1971,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Last of the Time Lords",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384700265",
+    "revision": 1384700265,
+    "expression": "1971",
+    "year_min": 1971,
+    "year_max": 1971,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Sound of Drums",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1376439914",
+    "revision": 1376439914,
+    "expression": "1972",
+    "year_min": 1972,
+    "year_max": 1972,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Last of the Time Lords",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384700265",
+    "revision": 1384700265,
+    "expression": "1972",
+    "year_min": 1972,
+    "year_max": 1972,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Kill the Moon",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388635479",
+    "revision": 1388635479,
+    "expression": "1972",
+    "year_min": 1972,
+    "year_max": 1972,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Empress of Mars",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387454157",
+    "revision": 1387454157,
+    "expression": "1972",
+    "year_min": 1972,
+    "year_max": 1972,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Closing Time (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387228163",
+    "revision": 1387228163,
+    "expression": "1973",
+    "year_min": 1973,
+    "year_max": 1973,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "1973",
+    "year_min": 1973,
+    "year_max": 1973,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Hide (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385973142",
+    "revision": 1385973142,
+    "expression": "1973",
+    "year_min": 1973,
+    "year_max": 1973,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Listen (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388541089",
+    "revision": 1388541089,
+    "expression": "1973",
+    "year_min": 1973,
+    "year_max": 1973,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Robot of Sherwood",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384402302",
+    "revision": 1384402302,
+    "expression": "1973",
+    "year_min": 1973,
+    "year_max": 1973,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Witch's Familiar",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382907521",
+    "revision": 1382907521,
+    "expression": "1973",
+    "year_min": 1973,
+    "year_max": 1973,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Invasion of the Dinosaurs",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384226021",
+    "revision": 1384226021,
+    "expression": "1974",
+    "year_min": 1974,
+    "year_max": 1974,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1974",
+    "year_min": 1974,
+    "year_max": 1974,
+    "status": "unverified_candidate",
+    "ordinal": 16
+  },
+  {
+    "story": "Night Terrors (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364308906",
+    "revision": 1364308906,
+    "expression": "1974",
+    "year_min": 1974,
+    "year_max": 1974,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "1974",
+    "year_min": 1974,
+    "year_max": 1974,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "The Crimson Horror",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388518652",
+    "revision": 1388518652,
+    "expression": "1974",
+    "year_min": 1974,
+    "year_max": 1974,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Hide (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385973142",
+    "revision": 1385973142,
+    "expression": "1974",
+    "year_min": 1974,
+    "year_max": 1974,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Hide (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385973142",
+    "revision": 1385973142,
+    "expression": "1974",
+    "year_min": 1974,
+    "year_max": 1974,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Listen (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388541089",
+    "revision": 1388541089,
+    "expression": "1974",
+    "year_min": 1974,
+    "year_max": 1974,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Listen (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388541089",
+    "revision": 1388541089,
+    "expression": "1974",
+    "year_min": 1974,
+    "year_max": 1974,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Deep Breath (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387213663",
+    "revision": 1387213663,
+    "expression": "1974",
+    "year_min": 1974,
+    "year_max": 1974,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Terror of the Zygons",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384243164",
+    "revision": 1384243164,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "A Christmas Carol (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428573",
+    "revision": 1364428573,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Closing Time (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387228163",
+    "revision": 1387228163,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Crimson Horror",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388518652",
+    "revision": 1388518652,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Power of Three (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1392124054",
+    "revision": 1392124054,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Kill the Moon",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388635479",
+    "revision": 1388635479,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Kill the Moon",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388635479",
+    "revision": 1388635479,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Death in Heaven",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386259951",
+    "revision": 1386259951,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Magician's Apprentice (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313868",
+    "revision": 1387313868,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Witch's Familiar",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382907521",
+    "revision": 1382907521,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "The Girl Who Died",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387237873",
+    "revision": 1387237873,
+    "expression": "1975",
+    "year_min": 1975,
+    "year_max": 1975,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1976",
+    "year_min": 1976,
+    "year_max": 1976,
+    "status": "unverified_candidate",
+    "ordinal": 7
+  },
+  {
+    "story": "The Sound of Drums",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1376439914",
+    "revision": 1376439914,
+    "expression": "1976",
+    "year_min": 1976,
+    "year_max": 1976,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Last of the Time Lords",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384700265",
+    "revision": 1384700265,
+    "expression": "1976",
+    "year_min": 1976,
+    "year_max": 1976,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Let's Kill Hitler",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1380683315",
+    "revision": 1380683315,
+    "expression": "1976",
+    "year_min": 1976,
+    "year_max": 1976,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Hide (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385973142",
+    "revision": 1385973142,
+    "expression": "1976",
+    "year_min": 1976,
+    "year_max": 1976,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Magician's Apprentice (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313868",
+    "revision": 1387313868,
+    "expression": "1976",
+    "year_min": 1976,
+    "year_max": 1976,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "Under the Lake",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387315781",
+    "revision": 1387315781,
+    "expression": "1976",
+    "year_min": 1976,
+    "year_max": 1976,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Knock Knock (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364309337",
+    "revision": 1364309337,
+    "expression": "1976",
+    "year_min": 1976,
+    "year_max": 1976,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Mawdryn Undead",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231753",
+    "revision": 1384231753,
+    "expression": "1977",
+    "year_min": 1977,
+    "year_max": 1977,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Mawdryn Undead",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231753",
+    "revision": 1384231753,
+    "expression": "1977",
+    "year_min": 1977,
+    "year_max": 1977,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "Mawdryn Undead",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231753",
+    "revision": 1384231753,
+    "expression": "1977",
+    "year_min": 1977,
+    "year_max": 1977,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "Mawdryn Undead",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231753",
+    "revision": 1384231753,
+    "expression": "1977",
+    "year_min": 1977,
+    "year_max": 1977,
+    "status": "unverified_candidate",
+    "ordinal": 8
+  },
+  {
+    "story": "The Girl Who Died",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387237873",
+    "revision": 1387237873,
+    "expression": "1977",
+    "year_min": 1977,
+    "year_max": 1977,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Stones of Blood",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384242972",
+    "revision": 1384242972,
+    "expression": "1978",
+    "year_min": 1978,
+    "year_max": 1978,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "City of Death",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386170648",
+    "revision": 1386170648,
+    "expression": "1979",
+    "year_min": 1979,
+    "year_max": 1979,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Attack of the Graske",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1383208955",
+    "revision": 1383208955,
+    "expression": "1979",
+    "year_min": 1979,
+    "year_max": 1979,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1979",
+    "year_min": 1979,
+    "year_max": 1979,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The God Complex",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391012066",
+    "revision": 1391012066,
+    "expression": "1979",
+    "year_min": 1979,
+    "year_max": 1979,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Pilot (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364309362",
+    "revision": 1364309362,
+    "expression": "1979",
+    "year_min": 1979,
+    "year_max": 1979,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Sound of Drums",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1376439914",
+    "revision": 1376439914,
+    "expression": "1980",
+    "year_min": 1980,
+    "year_max": 1980,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Before the Flood (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387208979",
+    "revision": 1387208979,
+    "expression": "1980",
+    "year_min": 1980,
+    "year_max": 1980,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Sound of Drums",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1376439914",
+    "revision": 1376439914,
+    "expression": "1981",
+    "year_min": 1981,
+    "year_max": 1981,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Doctor's Wife",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313219",
+    "revision": 1387313219,
+    "expression": "1981",
+    "year_min": 1981,
+    "year_max": 1981,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Flatline (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390361881",
+    "revision": 1390361881,
+    "expression": "1981",
+    "year_min": 1981,
+    "year_max": 1981,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Doctor Falls",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364563891",
+    "revision": 1364563891,
+    "expression": "1981",
+    "year_min": 1981,
+    "year_max": 1981,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Army of Ghosts",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1366046102",
+    "revision": 1366046102,
+    "expression": "1982",
+    "year_min": 1982,
+    "year_max": 1982,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Doctor's Wife",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313219",
+    "revision": 1387313219,
+    "expression": "1982",
+    "year_min": 1982,
+    "year_max": 1982,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Crimson Horror",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388518652",
+    "revision": 1388518652,
+    "expression": "1982",
+    "year_min": 1982,
+    "year_max": 1982,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Time Heist",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1355112537",
+    "revision": 1355112537,
+    "expression": "1982",
+    "year_min": 1982,
+    "year_max": 1982,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Witch's Familiar",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382907521",
+    "revision": 1382907521,
+    "expression": "1982",
+    "year_min": 1982,
+    "year_max": 1982,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "The Woman Who Lived",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384410251",
+    "revision": 1384410251,
+    "expression": "1982",
+    "year_min": 1982,
+    "year_max": 1982,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Mawdryn Undead",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231753",
+    "revision": 1384231753,
+    "expression": "1983",
+    "year_min": 1983,
+    "year_max": 1983,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Mawdryn Undead",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231753",
+    "revision": 1384231753,
+    "expression": "1983",
+    "year_min": 1983,
+    "year_max": 1983,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Mawdryn Undead",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231753",
+    "revision": 1384231753,
+    "expression": "1983",
+    "year_min": 1983,
+    "year_max": 1983,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Mawdryn Undead",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231753",
+    "revision": 1384231753,
+    "expression": "1983",
+    "year_min": 1983,
+    "year_max": 1983,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Mawdryn Undead",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384231753",
+    "revision": 1384231753,
+    "expression": "1983",
+    "year_min": 1983,
+    "year_max": 1983,
+    "status": "unverified_candidate",
+    "ordinal": 7
+  },
+  {
+    "story": "Ghost Light (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238352",
+    "revision": 1384238352,
+    "expression": "1983",
+    "year_min": 1983,
+    "year_max": 1983,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1983",
+    "year_min": 1983,
+    "year_max": 1983,
+    "status": "unverified_candidate",
+    "ordinal": 8
+  },
+  {
+    "story": "Closing Time (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387228163",
+    "revision": 1387228163,
+    "expression": "1983",
+    "year_min": 1983,
+    "year_max": 1983,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "The Crimson Horror",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388518652",
+    "revision": 1388518652,
+    "expression": "1983",
+    "year_min": 1983,
+    "year_max": 1983,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Cold War (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387324290",
+    "revision": 1387324290,
+    "expression": "1983",
+    "year_min": 1983,
+    "year_max": 1983,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Resurrection of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384242997",
+    "revision": 1384242997,
+    "expression": "1984",
+    "year_min": 1984,
+    "year_max": 1984,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Awakening (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384245631",
+    "revision": 1384245631,
+    "expression": "1984",
+    "year_min": 1984,
+    "year_max": 1984,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Under the Lake",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387315781",
+    "revision": 1387315781,
+    "expression": "1984",
+    "year_min": 1984,
+    "year_max": 1984,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Attack of the Cybermen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387026744",
+    "revision": 1387026744,
+    "expression": "1985",
+    "year_min": 1985,
+    "year_max": 1985,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1985",
+    "year_min": 1985,
+    "year_max": 1985,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Amy's Choice",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385578467",
+    "revision": 1385578467,
+    "expression": "1985",
+    "year_min": 1985,
+    "year_max": 1985,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Tenth Planet",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238410",
+    "revision": 1384238410,
+    "expression": "1986",
+    "year_min": 1986,
+    "year_max": 1986,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Twice Upon a Time (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384434539",
+    "revision": 1384434539,
+    "expression": "1986",
+    "year_min": 1986,
+    "year_max": 1986,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Father's Day (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1353991056",
+    "revision": 1353991056,
+    "expression": "1987",
+    "year_min": 1987,
+    "year_max": 1987,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Father's Day (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1353991056",
+    "revision": 1353991056,
+    "expression": "1987",
+    "year_min": 1987,
+    "year_max": 1987,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Father's Day (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1353991056",
+    "revision": 1353991056,
+    "expression": "1987",
+    "year_min": 1987,
+    "year_max": 1987,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Blink (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390795439",
+    "revision": 1390795439,
+    "expression": "1987",
+    "year_min": 1987,
+    "year_max": 1987,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Silver Nemesis",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238361",
+    "revision": 1384238361,
+    "expression": "1988",
+    "year_min": 1988,
+    "year_max": 1988,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Silver Nemesis",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238361",
+    "revision": 1384238361,
+    "expression": "1988",
+    "year_min": 1988,
+    "year_max": 1988,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Silver Nemesis",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384238361",
+    "revision": 1384238361,
+    "expression": "1988",
+    "year_min": 1988,
+    "year_max": 1988,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "1988",
+    "year_min": 1988,
+    "year_max": 1988,
+    "status": "unverified_candidate",
+    "ordinal": 7
+  },
+  {
+    "story": "The Caretaker (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1376747647",
+    "revision": 1376747647,
+    "expression": "1988",
+    "year_min": 1988,
+    "year_max": 1988,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Witch's Familiar",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382907521",
+    "revision": 1382907521,
+    "expression": "1988",
+    "year_min": 1988,
+    "year_max": 1988,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Girl Who Died",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387237873",
+    "revision": 1387237873,
+    "expression": "1988",
+    "year_min": 1988,
+    "year_max": 1988,
+    "status": "unverified_candidate",
+    "ordinal": 8
+  },
+  {
+    "story": "The God Complex",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391012066",
+    "revision": 1391012066,
+    "expression": "1989",
+    "year_min": 1989,
+    "year_max": 1989,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Return of Doctor Mysterio",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1357494558",
+    "revision": 1357494558,
+    "expression": "1992",
+    "year_min": 1992,
+    "year_max": 1992,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "1995",
+    "year_min": 1995,
+    "year_max": 1995,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "Utopia (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387316035",
+    "revision": 1387316035,
+    "expression": "1996",
+    "year_min": 1996,
+    "year_max": 1996,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Big Bang (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385533511",
+    "revision": 1385533511,
+    "expression": "1996",
+    "year_min": 1996,
+    "year_max": 1996,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Angels Take Manhattan",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388134814",
+    "revision": 1388134814,
+    "expression": "1996",
+    "year_min": 1996,
+    "year_max": 1996,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "The Witch's Familiar",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382907521",
+    "revision": 1382907521,
+    "expression": "1996",
+    "year_min": 1996,
+    "year_max": 1996,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "The Girl Who Died",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387237873",
+    "revision": 1387237873,
+    "expression": "1996",
+    "year_min": 1996,
+    "year_max": 1996,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "Hell Bent (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382870143",
+    "revision": 1382870143,
+    "expression": "1996",
+    "year_min": 1996,
+    "year_max": 1996,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Girl Who Died",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387237873",
+    "revision": 1387237873,
+    "expression": "2000",
+    "year_min": 2000,
+    "year_max": 2000,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Bells of Saint John",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388506724",
+    "revision": 1388506724,
+    "expression": "21st century",
+    "year_min": 2001,
+    "year_max": 2100,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Spyfall (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364309528",
+    "revision": 1364309528,
+    "expression": "21st century",
+    "year_min": 2001,
+    "year_max": 2100,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Father's Day (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1353991056",
+    "revision": 1353991056,
+    "expression": "2002",
+    "year_min": 2002,
+    "year_max": 2002,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "2002",
+    "year_min": 2002,
+    "year_max": 2002,
+    "status": "unverified_candidate",
+    "ordinal": 15
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "2005",
+    "year_min": 2005,
+    "year_max": 2005,
+    "status": "unverified_candidate",
+    "ordinal": 9
+  },
+  {
+    "story": "The Lazarus Experiment",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1311515413",
+    "revision": 1311515413,
+    "expression": "2005",
+    "year_min": 2005,
+    "year_max": 2005,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Fires of Pompeii",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388446385",
+    "revision": 1388446385,
+    "expression": "2005",
+    "year_min": 2005,
+    "year_max": 2005,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "2005",
+    "year_min": 2005,
+    "year_max": 2005,
+    "status": "unverified_candidate",
+    "ordinal": 9
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "2005",
+    "year_min": 2005,
+    "year_max": 2005,
+    "status": "unverified_candidate",
+    "ordinal": 10
+  },
+  {
+    "story": "Mummy on the Orient Express",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384398437",
+    "revision": 1384398437,
+    "expression": "2005",
+    "year_min": 2005,
+    "year_max": 2005,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Deep Breath (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387213663",
+    "revision": 1387213663,
+    "expression": "2005",
+    "year_min": 2005,
+    "year_max": 2005,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Into the Dalek",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384480460",
+    "revision": 1384480460,
+    "expression": "2005",
+    "year_min": 2005,
+    "year_max": 2005,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Shakespeare Code",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368321885",
+    "revision": 1368321885,
+    "expression": "2006",
+    "year_min": 2006,
+    "year_max": 2006,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "Hide (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385973142",
+    "revision": 1385973142,
+    "expression": "2006",
+    "year_min": 2006,
+    "year_max": 2006,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Deep Breath (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387213663",
+    "revision": 1387213663,
+    "expression": "2006",
+    "year_min": 2006,
+    "year_max": 2006,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Under the Lake",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387315781",
+    "revision": 1387315781,
+    "expression": "2006",
+    "year_min": 2006,
+    "year_max": 2006,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Blink (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390795439",
+    "revision": 1390795439,
+    "expression": "2007",
+    "year_min": 2007,
+    "year_max": 2007,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Blink (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390795439",
+    "revision": 1390795439,
+    "expression": "2007",
+    "year_min": 2007,
+    "year_max": 2007,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Death in Heaven",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386259951",
+    "revision": 1386259951,
+    "expression": "2007",
+    "year_min": 2007,
+    "year_max": 2007,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Lucky Day (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387494886",
+    "revision": 1387494886,
+    "expression": "2007",
+    "year_min": 2007,
+    "year_max": 2007,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Army of Ghosts",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1366046102",
+    "revision": 1366046102,
+    "expression": "2008",
+    "year_min": 2008,
+    "year_max": 2008,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Mummy on the Orient Express",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384398437",
+    "revision": 1384398437,
+    "expression": "2008",
+    "year_min": 2008,
+    "year_max": 2008,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Deep Breath (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387213663",
+    "revision": 1387213663,
+    "expression": "2008",
+    "year_min": 2008,
+    "year_max": 2008,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Into the Dalek",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384480460",
+    "revision": 1384480460,
+    "expression": "2008",
+    "year_min": 2008,
+    "year_max": 2008,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Kill the Moon",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388635479",
+    "revision": 1388635479,
+    "expression": "2008",
+    "year_min": 2008,
+    "year_max": 2008,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Magician's Apprentice (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313868",
+    "revision": 1387313868,
+    "expression": "2008",
+    "year_min": 2008,
+    "year_max": 2008,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Girl Who Died",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387237873",
+    "revision": 1387237873,
+    "expression": "2008",
+    "year_min": 2008,
+    "year_max": 2008,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "Hell Bent (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382870143",
+    "revision": 1382870143,
+    "expression": "2008",
+    "year_min": 2008,
+    "year_max": 2008,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Extremis (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364309318",
+    "revision": 1364309318,
+    "expression": "2008",
+    "year_min": 2008,
+    "year_max": 2008,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Pilot (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364309362",
+    "revision": 1364309362,
+    "expression": "2008",
+    "year_min": 2008,
+    "year_max": 2008,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The End of Time (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390096800",
+    "revision": 1390096800,
+    "expression": "2009",
+    "year_min": 2009,
+    "year_max": 2009,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Hide (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385973142",
+    "revision": 1385973142,
+    "expression": "2009",
+    "year_min": 2009,
+    "year_max": 2009,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "Hell Bent (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382870143",
+    "revision": 1382870143,
+    "expression": "2009",
+    "year_min": 2009,
+    "year_max": 2009,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Timelash",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386986548",
+    "revision": 1386986548,
+    "expression": "2010",
+    "year_min": 2010,
+    "year_max": 2010,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Big Bang (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385533511",
+    "revision": 1385533511,
+    "expression": "2010",
+    "year_min": 2010,
+    "year_max": 2010,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Mummy on the Orient Express",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384398437",
+    "revision": 1384398437,
+    "expression": "2010",
+    "year_min": 2010,
+    "year_max": 2010,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Heaven Sent (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382870074",
+    "revision": 1382870074,
+    "expression": "2010",
+    "year_min": 2010,
+    "year_max": 2010,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Smile (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1372638606",
+    "revision": 1372638606,
+    "expression": "2010",
+    "year_min": 2010,
+    "year_max": 2010,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Thin Ice (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390400448",
+    "revision": 1390400448,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Impossible Astronaut",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390525384",
+    "revision": 1390525384,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Curse of the Black Spot",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313109",
+    "revision": 1387313109,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Let's Kill Hitler",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1380683315",
+    "revision": 1380683315,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Let's Kill Hitler",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1380683315",
+    "revision": 1380683315,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Closing Time (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387228163",
+    "revision": 1387228163,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Closing Time (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387228163",
+    "revision": 1387228163,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 6
+  },
+  {
+    "story": "The Wedding of River Song",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428815",
+    "revision": 1364428815,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Wedding of River Song",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428815",
+    "revision": 1364428815,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Doctor, the Widow and the Wardrobe",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428730",
+    "revision": 1364428730,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 8
+  },
+  {
+    "story": "A Good Man Goes to War",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1381208859",
+    "revision": 1381208859,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Magician's Apprentice (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313868",
+    "revision": 1387313868,
+    "expression": "2011",
+    "year_min": 2011,
+    "year_max": 2011,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Dalek (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391589706",
+    "revision": 1391589706,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Fear Her",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1389217068",
+    "revision": 1389217068,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Snowmen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387238627",
+    "revision": 1387238627,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Snowmen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387238627",
+    "revision": 1387238627,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Snowmen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387238627",
+    "revision": 1387238627,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Asylum of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388115702",
+    "revision": 1388115702,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Angels Take Manhattan",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388134814",
+    "revision": 1388134814,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Angels Take Manhattan",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388134814",
+    "revision": 1388134814,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Time Heist",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1355112537",
+    "revision": 1355112537,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Witch's Familiar",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382907521",
+    "revision": 1382907521,
+    "expression": "2012",
+    "year_min": 2012,
+    "year_max": 2012,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Next Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1369497130",
+    "revision": 1369497130,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Snowmen",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387238627",
+    "revision": 1387238627,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Bells of Saint John",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388506724",
+    "revision": 1388506724,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Power of Three (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1392124054",
+    "revision": 1392124054,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Day of the Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388135028",
+    "revision": 1388135028,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Day of the Doctor",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388135028",
+    "revision": 1388135028,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Listen (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388541089",
+    "revision": 1388541089,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Deep Breath (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387213663",
+    "revision": 1387213663,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Caretaker (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1376747647",
+    "revision": 1376747647,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Magician's Apprentice (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387313868",
+    "revision": 1387313868,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "The Witch's Familiar",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382907521",
+    "revision": 1382907521,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 8
+  },
+  {
+    "story": "Heaven Sent (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382870074",
+    "revision": 1382870074,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "Hell Bent (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382870143",
+    "revision": 1382870143,
+    "expression": "2013",
+    "year_min": 2013,
+    "year_max": 2013,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Thin Ice (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390400448",
+    "revision": 1390400448,
+    "expression": "2014",
+    "year_min": 2014,
+    "year_max": 2014,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Mummy on the Orient Express",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384398437",
+    "revision": 1384398437,
+    "expression": "2014",
+    "year_min": 2014,
+    "year_max": 2014,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Witch's Familiar",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382907521",
+    "revision": 1382907521,
+    "expression": "2014",
+    "year_min": 2014,
+    "year_max": 2014,
+    "status": "unverified_candidate",
+    "ordinal": 7
+  },
+  {
+    "story": "The Girl Who Died",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387237873",
+    "revision": 1387237873,
+    "expression": "2014",
+    "year_min": 2014,
+    "year_max": 2014,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Girl Who Died",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387237873",
+    "revision": 1387237873,
+    "expression": "2014",
+    "year_min": 2014,
+    "year_max": 2014,
+    "status": "unverified_candidate",
+    "ordinal": 7
+  },
+  {
+    "story": "Thin Ice (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390400448",
+    "revision": 1390400448,
+    "expression": "2015",
+    "year_min": 2015,
+    "year_max": 2015,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "Extremis (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364309318",
+    "revision": 1364309318,
+    "expression": "2015",
+    "year_min": 2015,
+    "year_max": 2015,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Smile (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1372638606",
+    "revision": 1372638606,
+    "expression": "2015",
+    "year_min": 2015,
+    "year_max": 2015,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Knock Knock (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364309337",
+    "revision": 1364309337,
+    "expression": "2015",
+    "year_min": 2015,
+    "year_max": 2015,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Return of Doctor Mysterio",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1357494558",
+    "revision": 1357494558,
+    "expression": "2016",
+    "year_min": 2016,
+    "year_max": 2016,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Lazarus Experiment",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1311515413",
+    "revision": 1311515413,
+    "expression": "2017",
+    "year_min": 2017,
+    "year_max": 2017,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Survivors of the Flux",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364305710",
+    "revision": 1364305710,
+    "expression": "2017",
+    "year_min": 2017,
+    "year_max": 2017,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Enemy of the World",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384245758",
+    "revision": 1384245758,
+    "expression": "2018",
+    "year_min": 2018,
+    "year_max": 2018,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Resolution (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1353641357",
+    "revision": 1353641357,
+    "expression": "2019",
+    "year_min": 2019,
+    "year_max": 2019,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Revolution of the Daleks",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387799706",
+    "revision": 1387799706,
+    "expression": "2019",
+    "year_min": 2019,
+    "year_max": 2019,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Story & the Engine",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1367209186",
+    "revision": 1367209186,
+    "expression": "2019",
+    "year_min": 2019,
+    "year_max": 2019,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Hungry Earth",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364309509",
+    "revision": 1364309509,
+    "expression": "2020",
+    "year_min": 2020,
+    "year_max": 2020,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Joy to the World (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1383466351",
+    "revision": 1383466351,
+    "expression": "2020",
+    "year_min": 2020,
+    "year_max": 2020,
+    "status": "unverified_candidate",
+    "ordinal": 5
+  },
+  {
+    "story": "War of the Sontarans",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382223535",
+    "revision": 1382223535,
+    "expression": "2021",
+    "year_min": 2021,
+    "year_max": 2021,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Village of the Angels",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364300718",
+    "revision": 1364300718,
+    "expression": "2021",
+    "year_min": 2021,
+    "year_max": 2021,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Survivors of the Flux",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364305710",
+    "revision": 1364305710,
+    "expression": "2021",
+    "year_min": 2021,
+    "year_max": 2021,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Vanquishers",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1372399749",
+    "revision": 1372399749,
+    "expression": "2021",
+    "year_min": 2021,
+    "year_max": 2021,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Devil's Chord",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1374021452",
+    "revision": 1374021452,
+    "expression": "2024",
+    "year_min": 2024,
+    "year_max": 2024,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Joy to the World (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1383466351",
+    "revision": 1383466351,
+    "expression": "2024",
+    "year_min": 2024,
+    "year_max": 2024,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Joy to the World (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1383466351",
+    "revision": 1383466351,
+    "expression": "2024",
+    "year_min": 2024,
+    "year_max": 2024,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Joy to the World (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1383466351",
+    "revision": 1383466351,
+    "expression": "2024",
+    "year_min": 2024,
+    "year_max": 2024,
+    "status": "unverified_candidate",
+    "ordinal": 4
+  },
+  {
+    "story": "Lucky Day (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387494886",
+    "revision": 1387494886,
+    "expression": "2024",
+    "year_min": 2024,
+    "year_max": 2024,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Joy to the World (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1383466351",
+    "revision": 1383466351,
+    "expression": "2025",
+    "year_min": 2025,
+    "year_max": 2025,
+    "status": "unverified_candidate",
+    "ordinal": 3
+  },
+  {
+    "story": "The Robot Revolution",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384505056",
+    "revision": 1384505056,
+    "expression": "2025",
+    "year_min": 2025,
+    "year_max": 2025,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Robot Revolution",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384505056",
+    "revision": 1384505056,
+    "expression": "2025",
+    "year_min": 2025,
+    "year_max": 2025,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Robot Revolution",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384505056",
+    "revision": 1384505056,
+    "expression": "2025",
+    "year_min": 2025,
+    "year_max": 2025,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "Lux (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388071524",
+    "revision": 1388071524,
+    "expression": "2025",
+    "year_min": 2025,
+    "year_max": 2025,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Well (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384505079",
+    "revision": 1384505079,
+    "expression": "2025",
+    "year_min": 2025,
+    "year_max": 2025,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Lucky Day (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387494886",
+    "revision": 1387494886,
+    "expression": "2025",
+    "year_min": 2025,
+    "year_max": 2025,
+    "status": "unverified_candidate",
+    "ordinal": 2
+  },
+  {
+    "story": "The Interstellar Song Contest",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384035729",
+    "revision": 1384035729,
+    "expression": "2025",
+    "year_min": 2025,
+    "year_max": 2025,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Wish World",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1385578169",
+    "revision": 1385578169,
+    "expression": "2025",
+    "year_min": 2025,
+    "year_max": 2025,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Empire of Death (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384495867",
+    "revision": 1384495867,
+    "expression": "2046",
+    "year_min": 2046,
+    "year_max": 2046,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Empire of Death (Doctor Who episode)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384495867",
+    "revision": 1384495867,
+    "expression": "2046",
+    "year_min": 2046,
+    "year_max": 2046,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Kill the Moon",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1388635479",
+    "revision": 1388635479,
+    "expression": "2049",
+    "year_min": 2049,
+    "year_max": 2049,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Waters of Mars",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1392248017",
+    "revision": 1392248017,
+    "expression": "2059",
+    "year_min": 2059,
+    "year_max": 2059,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Waters of Mars",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1392248017",
+    "revision": 1392248017,
+    "expression": "2059",
+    "year_min": 2059,
+    "year_max": 2059,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Moonbase",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1391972142",
+    "revision": 1391972142,
+    "expression": "2070",
+    "year_min": 2070,
+    "year_max": 2070,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Warriors of the Deep",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384245623",
+    "revision": 1384245623,
+    "expression": "2084",
+    "year_min": 2084,
+    "year_max": 2084,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Rebel Flesh",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1359879575",
+    "revision": 1359879575,
+    "expression": "22nd century",
+    "year_min": 2101,
+    "year_max": 2200,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Under the Lake",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387315781",
+    "revision": 1387315781,
+    "expression": "2119",
+    "year_min": 2119,
+    "year_max": 2119,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Before the Flood (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387208979",
+    "revision": 1387208979,
+    "expression": "2119",
+    "year_min": 2119,
+    "year_max": 2119,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "Dinosaurs on a Spaceship",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387284397",
+    "revision": 1387284397,
+    "expression": "2367",
+    "year_min": 2367,
+    "year_max": 2367,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Colony in Space",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384244514",
+    "revision": 1384244514,
+    "expression": "2472",
+    "year_min": 2472,
+    "year_max": 2472,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Frontier in Space",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384243100",
+    "revision": 1384243100,
+    "expression": "26th century",
+    "year_min": 2501,
+    "year_max": 2600,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Beast Below",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428354",
+    "revision": 1364428354,
+    "expression": "29th century",
+    "year_min": 2801,
+    "year_max": 2900,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Mutants",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384230928",
+    "revision": 1384230928,
+    "expression": "30th century",
+    "year_min": 2901,
+    "year_max": 3000,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Sleep No More (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382898257",
+    "revision": 1382898257,
+    "expression": "38th century",
+    "year_min": 3701,
+    "year_max": 3800,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Planet of the Ood",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1384292608",
+    "revision": 1384292608,
+    "expression": "4126",
+    "year_min": 4126,
+    "year_max": 4126,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Joy to the World (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1383466351",
+    "revision": 1383466351,
+    "expression": "4202",
+    "year_min": 4202,
+    "year_max": 4202,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Cold War (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1387324290",
+    "revision": 1387324290,
+    "expression": "5000",
+    "year_min": 5000,
+    "year_max": 5000,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Talons of Weng-Chiang",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1386185235",
+    "revision": 1386185235,
+    "expression": "51st century",
+    "year_min": 5001,
+    "year_max": 5100,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Girl in the Fireplace",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1368727887",
+    "revision": 1368727887,
+    "expression": "51st century",
+    "year_min": 5001,
+    "year_max": 5100,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Silence in the Library",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428798",
+    "revision": 1364428798,
+    "expression": "51st century",
+    "year_min": 5001,
+    "year_max": 5100,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "The Beast Below",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1364428354",
+    "revision": 1364428354,
+    "expression": "52nd century",
+    "year_min": 5101,
+    "year_max": 5200,
+    "status": "unverified_candidate",
+    "ordinal": 1
+  },
+  {
+    "story": "The Husbands of River Song",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1390649743",
+    "revision": 1390649743,
+    "expression": "5343",
+    "year_min": 5343,
+    "year_max": 5343,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  },
+  {
+    "story": "Heaven Sent (Doctor Who)",
+    "source": "https://en.wikipedia.org/w/index.php?oldid=1382870074",
+    "revision": 1382870074,
+    "expression": "7000",
+    "year_min": 7000,
+    "year_max": 7000,
+    "status": "unverified_candidate",
+    "ordinal": 0
+  }
+]
