@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/bootstrap_catalog.py', 'scripts/extract_timelines.py', '.github/workflows/index.yml']
+    paths: ['data/source_catalog.json','scripts/bootstrap_catalog.py', 'scripts/extract_timelines.py', '.github/workflows/index.yml']
 permissions:
   contents: write
 concurrency:
