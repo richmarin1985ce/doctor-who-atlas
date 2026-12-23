@@ -1,0 +1,3 @@
+# Fixed and unfixed points
+
+Atlas convention: narrative events are fixed by default, without a fixed-point label or tag. Explicit player choices that produce alternative narrative outcomes are the only events marked as unfixed points in time. Record the available outcomes and shared preceding/succeeding events where supported. Ordinary gameplay mechanics are not necessarily narrative events. Unknown dates, disputed continuity and interpretive hypotheses remain separate from fixed/unfixed status. This is an atlas convention, not a claim that every event is an explicitly established fixed point in Doctor Who canon.
