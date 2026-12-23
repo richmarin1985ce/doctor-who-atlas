@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/extract_timelines.py', '.github/workflows/index.yml']
+    paths: ['scripts/bootstrap_catalog.py', 'scripts/extract_timelines.py', '.github/workflows/index.yml']
 permissions:
   contents: write
 concurrency:
@@ -17,6 +17,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - run: python3 scripts/bootstrap_catalog.py
       - run: python3 scripts/index_updates.py
       - run: python3 scripts/extract_timelines.py
       - run: |
