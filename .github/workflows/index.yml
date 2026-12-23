@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '23 */6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/extract_timelines.py', '.github/workflows/index.yml']
 permissions:
   contents: write
 concurrency:
@@ -11,10 +14,11 @@ concurrency:
 jobs:
   index:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/index_updates.py
+      - run: python3 scripts/extract_timelines.py
       - run: |
           git config user.name 'atlas-index[bot]'
           git config user.email 'atlas-index@users.noreply.github.com'
