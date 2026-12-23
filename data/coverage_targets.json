@@ -1,0 +1,61 @@
+{
+  "status": "coverage targets, not completed imports",
+  "media": {
+    "audio": [
+      "Big Finish Doctor Who",
+      "BBC radio",
+      "Doctor Who Unbound",
+      "The War Doctor",
+      "Torchwood",
+      "Gallifrey",
+      "Bernice Summerfield"
+    ],
+    "books": [
+      "Virgin New Adventures",
+      "Virgin Missing Adventures",
+      "BBC Eighth Doctor Adventures",
+      "Past Doctor Adventures",
+      "New Series Adventures",
+      "Faction Paradox",
+      "Short Trips",
+      "Target novelisations"
+    ],
+    "comics": [
+      "Doctor Who Magazine",
+      "TV Comic",
+      "Titan Comics",
+      "IDW",
+      "Doctor Who Adventures"
+    ],
+    "games": [
+      "City of the Daleks",
+      "Blood of the Cybermen",
+      "TARDIS",
+      "Shadows of the Vashta Nerada",
+      "The Gunpowder Plot",
+      "The Eternity Clock",
+      "Return to Earth",
+      "Evacuation Earth",
+      "The Edge of Time",
+      "The Edge of Reality",
+      "The Lonely Assassins",
+      "Destiny of the Doctors"
+    ],
+    "cross_media": [
+      "Time Lord Victorious",
+      "Doom's Day",
+      "Circuit Breaker"
+    ],
+    "screen": [
+      "Classic Doctor Who",
+      "Modern Doctor Who",
+      "Torchwood",
+      "The Sarah Jane Adventures",
+      "Class",
+      "K-9",
+      "Webcasts",
+      "Minisodes"
+    ]
+  },
+  "policy": "Record licensing, official status, continuity claims and conflicting evidence independently. Distinguish adaptations from original events, optional gameplay from fixed narrative, and licensed from unlicensed works. No image downloads."
+}
