@@ -1,0 +1,26 @@
+name: Source index
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: source-index
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/index_updates.py
+      - run: |
+          git config user.name 'atlas-index[bot]'
+          git config user.email 'atlas-index@users.noreply.github.com'
+          git add data/index
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update source revision index'
+            git pull --rebase
+            git push
+          fi
