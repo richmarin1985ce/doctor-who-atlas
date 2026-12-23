@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "medium": "television",
+      "url": "https://en.wikipedia.org/wiki/List_of_Doctor_Who_episodes",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "audio",
+      "url": "https://en.wikipedia.org/wiki/List_of_Doctor_Who_audio_releases",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "audio",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Who_audio_productions",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "novelisation",
+      "url": "https://en.wikipedia.org/wiki/List_of_Doctor_Who_novelisations",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "anthology",
+      "url": "https://en.wikipedia.org/wiki/List_of_Doctor_Who_anthologies",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "cross-media",
+      "url": "https://en.wikipedia.org/wiki/Whoniverse",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "comics",
+      "url": "https://media.titan-comics.com/comics/rights/guides/files/Complete_Backlist_Comics_Rights_Guide_lowres.pdf",
+      "status": "discovery_pending"
+    },
+    {
+      "medium": "wiki",
+      "url": "https://tardis.wiki/",
+      "status": "discovery_pending"
+    }
+  ]
+}
