@@ -1,0 +1,3 @@
+# Text-only atlas
+
+Do not download, mirror, commit or embed image binaries, thumbnails, base64 image payloads or third-party artwork. Store textual records, original summaries, dates, relationships and source references. External image URLs may be displayed only with documented permission for hotlinking and applicable attribution; otherwise link to the source page without embedding. No access-control bypass. Original schematic diagrams may be rendered from code at runtime. Keep unverified date candidates separate from confirmed events; never infer a date merely from a number. Preserve unknown dates and relative ordering.
